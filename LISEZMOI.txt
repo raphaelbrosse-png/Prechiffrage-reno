@@ -1,0 +1,4 @@
+Préchiffrage réno 1.0.1
+
+Sur PC : ouvrez index.html avec Microsoft Edge, puis créez un raccourci (voir la notice).
+Sur Android : mettez ce dossier en ligne sur GitHub Pages, puis installez l'appli depuis Chrome (voir la notice).
